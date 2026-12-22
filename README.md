@@ -1,6 +1,7 @@
 # osTicket Helpdesk (Docker)
 
 Автор: Лялькин Геннадий
+
 Self-hosted helpdesk для интернет-провайдера: osTicket + MariaDB + Nginx (TLS) + Mailpit.
 
 ## Установка
